@@ -39,7 +39,7 @@ export default function FormatPicker() {
         <Link className="text-link" to={to('services')}>{t.actions.allServices}</Link>
       </div>
       <div className="formats-shot">
-        <Still name={site.heroImage} alt="" sizes="(min-width: 900px) 60vw, 100vw" />
+        <Still name={site.guideImage} alt="" sizes="(min-width: 900px) 60vw, 100vw" />
         <div className="formats-guide" style={guideFor(current.ratio)}><span>{current.ratio}</span></div>
       </div>
     </div>

@@ -7,7 +7,7 @@ import Logo from './Logo';
 const LINKS = ['work', 'services', 'about', 'contact'];
 
 export default function Header() {
-  const { lang, page, t, to } = useSite();
+  const { lang, page, project, t, to } = useSite();
   const { pathname } = useLocation();
   const [scrolled, setScrolled] = useState(false);
   const menu = useRef(null);
@@ -28,7 +28,7 @@ export default function Header() {
     <li key={key}><NavLink to={to(key)}>{t.nav[key]}</NavLink></li>
   ));
   const language = (
-    <Link className="language" to={pathFor(other, page ?? 'home')} lang={other} hrefLang={other}>
+    <Link className="language" to={pathFor(other, page ?? 'home', project?.id)} lang={other} hrefLang={other}>
       {other === 'en' ? 'English' : 'Nederlands'}
     </Link>
   );

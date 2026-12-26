@@ -13,8 +13,11 @@
     "address": "",
     "kvk": "",
     "btw": "",
-    "heroImage": "juichen",
-    "heroVideo": ""
+    "heroImage": "opening",
+    "heroVideo": "/media/opening.mp4",
+    "heroVideoSmall": "/media/opening-small.mp4",
+    "heroFilm": "partners-in-beeld",
+    "guideImage": "juichen"
   },
   "projects": [
     {
@@ -37,7 +40,19 @@
         "context": "Skills Heroes x WorldSkills 2025",
         "text": "Three young professionals, three disciplines, one dream. The film follows pastry chef Maud van Dijk, baker Max van Nieuwaal and CAD draughtsman Noud Meesen on their way to Skills The Finals and WorldSkills 2025. In Dutch.",
         "alt": "Two women being interviewed in an empty event hall, with large screens behind them"
-      }
+      },
+      "stills": [
+        {
+          "image": "juichen",
+          "nl": "Een man juicht met beide armen in de lucht tussen een klappend publiek",
+          "en": "A man cheers with both arms in the air among an applauding crowd"
+        },
+        {
+          "image": "winnaar",
+          "nl": "Een man met bril steekt lachend zijn vuist op in fel podiumlicht",
+          "en": "A man wearing glasses raises his fist and smiles in bright stage light"
+        }
+      ]
     },
     {
       "id": "partners-in-beeld",
@@ -59,37 +74,102 @@
         "context": "Partners in Beeld",
         "text": "A camera bag opens and a year of assignments passes by, from building site and river to conference hall. Made at Partners in Beeld, as a thank-you to their clients.",
         "alt": "Close-up of a drone's camera lenses in the dark"
-      }
+      },
+      "stills": [
+        {
+          "image": "tas-lasser",
+          "nl": "Een lasser met helm werkt aan een stalen buis, met blauw licht en vonken",
+          "en": "A welder in a helmet works on a steel pipe, with blue light and sparks"
+        },
+        {
+          "image": "tas-publiek",
+          "nl": "Publiek in een donkere zaal, iemand filmt het podium met een telefoon",
+          "en": "An audience in a dark hall, someone films the stage with a phone"
+        },
+        {
+          "image": "tas-brug",
+          "nl": "Laag onder een brug door, met laag zonlicht over het water",
+          "en": "Flying low under a bridge, with low sunlight across the water"
+        },
+        {
+          "image": "tas-rivier",
+          "nl": "Een schip vaart over de Rijn richting Keulen",
+          "en": "A ship sails up the Rhine towards Cologne"
+        },
+        {
+          "image": "tas-trap",
+          "nl": "Recht omhoog gefilmd in een trappenhuis met een lamp van messing",
+          "en": "Looking straight up a stairwell with a brass lamp"
+        },
+        {
+          "image": "tas-ketting",
+          "nl": "Handen in werkhandschoenen maken een ketting vast",
+          "en": "Gloved hands fasten a chain"
+        }
+      ]
     }
   ],
   "nl": {
-    "nav": { "work": "Werk", "services": "Diensten", "about": "Over", "contact": "Contact", "menu": "Menu", "close": "Sluiten", "skip": "Naar de inhoud", "home": "MVG Studios, naar de homepage" },
-    "actions": { "start": "Vertel over je project", "watch": "Bekijk de film", "allServices": "Alle diensten", "about": "Over de studio", "request": "Vraag dit aan", "pause": "Pauzeer beeld", "play": "Speel beeld af", "closeFilm": "Sluit de film", "youtube": "Bekijk op YouTube" },
+    "nav": {
+      "work": "Werk",
+      "services": "Diensten",
+      "about": "Over",
+      "contact": "Contact",
+      "menu": "Menu",
+      "close": "Sluiten",
+      "skip": "Naar de inhoud",
+      "home": "MVG Studios, naar de homepage"
+    },
+    "actions": {
+      "start": "Vertel over je project",
+      "watch": "Bekijk de film",
+      "allServices": "Alle diensten",
+      "about": "Over de studio",
+      "request": "Vraag dit aan",
+      "pause": "Pauzeer beeld",
+      "play": "Speel beeld af",
+      "closeFilm": "Sluit de film",
+      "youtube": "Bekijk op YouTube",
+      "more": "Over deze film"
+    },
     "home": {
       "metaTitle": "MVG Studios | Videoproductie voor events en bedrijven",
       "metaDescription": "MVG Studios maakt aftermovies, eventfilms, bedrijfsfilms en social video. Een onafhankelijke videoproductiestudio uit Amsterdam.",
       "title": "De beste verhalen volgen geen script.",
       "text": "MVG Studios filmt evenementen, bedrijven en de mensen die ze maken. Vanuit Amsterdam, op de plek waar het gebeurt.",
-      "heroAlt": "Een man juicht met beide armen in de lucht tussen een klappend publiek",
+      "heroAlt": "Beelden uit een film: een lasser aan het werk, publiek in een zaal, een vlucht onder een brug en een schip op de Rijn",
       "servicesTitle": "Eén moment, elk formaat.",
       "servicesText": "Kies wat je wilt maken en zie wat er met het beeld gebeurt.",
       "processTitle": "Van gesprek tot film",
       "process": [
-        { "title": "Gesprek", "text": "Jij vertelt wat er op de dag gebeurt en wie de film moet zien. Wij vertellen wat we filmen en waarom." },
-        { "title": "Draaien", "text": "We komen voorbereid op locatie en blijven klein waar dat kan. Zo blijven mensen zichzelf voor de camera." },
-        { "title": "Montage", "text": "We zoeken het verhaal in het materiaal en leveren de film op in de formaten die je nodig hebt." }
-      ]
+        {
+          "title": "Gesprek",
+          "text": "Jij vertelt wat er op de dag gebeurt en wie de film moet zien. Wij vertellen wat we filmen en waarom."
+        },
+        {
+          "title": "Draaien",
+          "text": "We komen voorbereid op locatie en blijven klein waar dat kan. Zo blijven mensen zichzelf voor de camera."
+        },
+        {
+          "title": "Montage",
+          "text": "We zoeken het verhaal in het materiaal en leveren de film op in de formaten die je nodig hebt."
+        }
+      ],
+      "heroCredit": "Beeld uit Een jaar in één tas"
     },
-    "cta": { "title": "Welk moment wil je bewaren?", "text": "Een datum en een idee zijn genoeg om te beginnen." },
+    "cta": {
+      "title": "Welk moment wil je bewaren?",
+      "text": "Een datum en een idee zijn genoeg om te beginnen."
+    },
     "work": {
       "metaTitle": "Werk | MVG Studios",
       "metaDescription": "Films van MVG Studios, waaronder Gevormd door Druk: een documentair portret van drie jonge vakmensen op weg naar WorldSkills 2025.",
       "title": "Werk",
       "text": "Films over echte mensen, op het moment dat het erom gaat.",
       "makers": "Gemaakt door",
-      "length": "Lengte",
       "year": "Jaar",
-      "for": "Context"
+      "for": "Context",
+      "kind": "Soort film"
     },
     "services": {
       "metaTitle": "Diensten: aftermovie, bedrijfsfilm, commercial, social | MVG Studios",
@@ -98,11 +178,44 @@
       "text": "Events en bedrijfsfilms zijn de kern. Commercials en social video maken we met dezelfde aandacht.",
       "suited": "Geschikt voor",
       "items": [
-        { "id": "event", "ratio": "2.39:1", "title": "Aftermovie en eventfilm", "short": "De sfeer, de mensen en de momenten waar het om ging.", "long": "Een eventfilm draait om energie en emotie. We bereiden de dag voor, letten op locatie op wat er echt gebeurt en monteren een film die niet alleen laat zien wat er was, maar ook hoe het voelde.", "suited": "Festivals, congressen, wedstrijden, openingen en personeelsfeesten" },
-        { "id": "corporate", "ratio": "16:9", "title": "Bedrijfsfilm", "short": "Geef je organisatie een herkenbaar gezicht en een verhaal dat blijft hangen.", "long": "Van merkfilm en bedrijfsverhaal tot interview en interne communicatie. We bouwen elke productie rond wie er kijkt, wat ze moeten onthouden en waar de film te zien is.", "suited": "Websites, werving, presentaties en interne communicatie" },
-        { "id": "commercial", "ratio": "4:5", "title": "Commercial", "short": "Eén idee voor je product, dienst of campagne, helder in beeld.", "long": "Een campagnefilm heeft weinig tijd. Daarom kiezen we één idee, werken we het vooraf uit en houden we alles weg wat er niet aan bijdraagt.", "suited": "Productlanceringen, campagnes en online advertenties" },
-        { "id": "social", "ratio": "9:16", "title": "Social video", "short": "Korte, staande video voor de plek waar je publiek al kijkt.", "long": "Social video is geen bijgesneden restmateriaal. We houden tijdens het draaien al rekening met staand beeld, een sterk eerste shot en kijkers die het geluid uit hebben.", "suited": "Instagram, TikTok, YouTube Shorts en LinkedIn" }
-      ]
+        {
+          "id": "event",
+          "ratio": "2.39:1",
+          "title": "Aftermovie en eventfilm",
+          "short": "De sfeer, de mensen en de momenten waar het om ging.",
+          "long": "Een eventfilm draait om energie en emotie. We bereiden de dag voor, letten op locatie op wat er echt gebeurt en monteren een film die niet alleen laat zien wat er was, maar ook hoe het voelde.",
+          "suited": "Festivals, congressen, wedstrijden, openingen en personeelsfeesten",
+          "clip": "dienst-event"
+        },
+        {
+          "id": "corporate",
+          "ratio": "16:9",
+          "title": "Bedrijfsfilm",
+          "short": "Geef je organisatie een herkenbaar gezicht en een verhaal dat blijft hangen.",
+          "long": "Van merkfilm en bedrijfsverhaal tot interview en interne communicatie. We bouwen elke productie rond wie er kijkt, wat ze moeten onthouden en waar de film te zien is.",
+          "suited": "Websites, werving, presentaties en interne communicatie",
+          "clip": "dienst-bedrijf"
+        },
+        {
+          "id": "commercial",
+          "ratio": "4:5",
+          "title": "Commercial",
+          "short": "Eén idee voor je product, dienst of campagne, helder in beeld.",
+          "long": "Een campagnefilm heeft weinig tijd. Daarom kiezen we één idee, werken we het vooraf uit en houden we alles weg wat er niet aan bijdraagt.",
+          "suited": "Productlanceringen, campagnes en online advertenties",
+          "clip": "dienst-commercial"
+        },
+        {
+          "id": "social",
+          "ratio": "9:16",
+          "title": "Social video",
+          "short": "Korte, staande video voor de plek waar je publiek al kijkt.",
+          "long": "Social video is geen bijgesneden restmateriaal. We houden tijdens het draaien al rekening met staand beeld, een sterk eerste shot en kijkers die het geluid uit hebben.",
+          "suited": "Instagram, TikTok, YouTube Shorts en LinkedIn",
+          "clip": "dienst-social"
+        }
+      ],
+      "credit": "De bewegende beelden op deze pagina komen uit Een jaar in één tas, gemaakt bij Partners in Beeld."
     },
     "about": {
       "metaTitle": "Over de studio | MVG Studios",
@@ -124,13 +237,35 @@
       "title": "Vertel over je project",
       "text": "Nog niet alles rond? Geen probleem. Een datum en een idee zijn genoeg om te beginnen.",
       "direct": "Liever direct mailen?",
-      "name": "Naam", "company": "Bedrijf of organisatie", "email": "E-mailadres", "phone": "Telefoonnummer", "type": "Wat wil je maken?", "choose": "Maak een keuze", "unsure": "Weet ik nog niet", "date": "Datum van het event of de draaidag", "budget": "Budget", "message": "Waar gaat het over?", "messageHint": "Wat gebeurt er, waar is het en wie moet de film zien?", "optional": "niet verplicht",
-      "budgets": ["Zeg ik liever niet", "Tot € 1.000", "€ 1.000 tot € 2.500", "€ 2.500 tot € 5.000", "€ 5.000 tot € 10.000", "Meer dan € 10.000"],
+      "name": "Naam",
+      "company": "Bedrijf of organisatie",
+      "email": "E-mailadres",
+      "phone": "Telefoonnummer",
+      "type": "Wat wil je maken?",
+      "choose": "Maak een keuze",
+      "unsure": "Weet ik nog niet",
+      "date": "Datum van het event of de draaidag",
+      "budget": "Budget",
+      "message": "Waar gaat het over?",
+      "messageHint": "Wat gebeurt er, waar is het en wie moet de film zien?",
+      "optional": "niet verplicht",
+      "budgets": [
+        "Zeg ik liever niet",
+        "Tot € 1.000",
+        "€ 1.000 tot € 2.500",
+        "€ 2.500 tot € 5.000",
+        "€ 5.000 tot € 10.000",
+        "Meer dan € 10.000"
+      ],
       "privacy": "We gebruiken je gegevens alleen om te reageren. Lees de",
       "privacyLink": "privacyverklaring",
-      "submit": "Verstuur aanvraag", "sending": "Aanvraag wordt verstuurd",
-      "sentTitle": "Je aanvraag is verstuurd", "sentText": "We reageren op het e-mailadres dat je hebt ingevuld.",
-      "fallbackTitle": "Versturen lukt nu niet via de website", "fallbackText": "Je tekst is niet kwijt. Open hem in je mailprogramma en verstuur hem van daaruit.", "fallbackButton": "Open als e-mail",
+      "submit": "Verstuur aanvraag",
+      "sending": "Aanvraag wordt verstuurd",
+      "sentTitle": "Je aanvraag is verstuurd",
+      "sentText": "We reageren op het e-mailadres dat je hebt ingevuld.",
+      "fallbackTitle": "Versturen lukt nu niet via de website",
+      "fallbackText": "Je tekst is niet kwijt. Open hem in je mailprogramma en verstuur hem van daaruit.",
+      "fallbackButton": "Open als e-mail",
       "subject": "Aanvraag"
     },
     "privacy": {
@@ -138,44 +273,116 @@
       "metaDescription": "Welke gegevens MVG Studios via deze website verwerkt, en waarom.",
       "title": "Privacy\u00adverklaring",
       "sections": [
-        { "title": "Contactformulier", "text": "Vul je het formulier in, dan ontvangen we je naam, e-mailadres, bericht en wat je verder zelf invult. We gebruiken die gegevens om op je aanvraag te reageren en verkopen ze niet. Het bericht komt als e-mail bij ons binnen, via onze mailprovider." },
-        { "title": "Hoe lang we gegevens bewaren", "text": "We bewaren je bericht zolang dat nodig is om je aanvraag te behandelen. Wordt het een opdracht, dan gelden ook de wettelijke bewaartermijnen voor de administratie." },
-        { "title": "Films via YouTube", "text": "Een deel van de films staat op YouTube. Zo'n film laadt pas als je op afspelen klikt. Vanaf dat moment maakt je browser verbinding met YouTube, dat dan gegevens zoals je IP-adres ontvangt en cookies kan plaatsen. We gebruiken de privacyvriendelijke versie van de speler." },
-        { "title": "Cookies en statistieken", "text": "Deze website plaatst zelf geen cookies en gebruikt geen trackers. De hostingpartij, Vercel, verwerkt technische gegevens zoals je IP-adres om de site te tonen en te beveiligen." },
-        { "title": "Je rechten", "text": "Je kunt vragen welke gegevens we van je hebben, en ze laten verbeteren of verwijderen. Stuur daarvoor een e-mail. Je kunt ook een klacht indienen bij de Autoriteit Persoonsgegevens." }
+        {
+          "title": "Contactformulier",
+          "text": "Vul je het formulier in, dan ontvangen we je naam, e-mailadres, bericht en wat je verder zelf invult. We gebruiken die gegevens om op je aanvraag te reageren en verkopen ze niet. Het bericht komt als e-mail bij ons binnen, via onze mailprovider."
+        },
+        {
+          "title": "Hoe lang we gegevens bewaren",
+          "text": "We bewaren je bericht zolang dat nodig is om je aanvraag te behandelen. Wordt het een opdracht, dan gelden ook de wettelijke bewaartermijnen voor de administratie."
+        },
+        {
+          "title": "Films via YouTube",
+          "text": "Een deel van de films staat op YouTube. Zo'n film laadt pas als je op afspelen klikt. Vanaf dat moment maakt je browser verbinding met YouTube, dat dan gegevens zoals je IP-adres ontvangt en cookies kan plaatsen. We gebruiken de privacyvriendelijke versie van de speler."
+        },
+        {
+          "title": "Cookies en statistieken",
+          "text": "Deze website plaatst zelf geen cookies en gebruikt geen trackers. De hostingpartij, Vercel, verwerkt technische gegevens zoals je IP-adres om de site te tonen en te beveiligen."
+        },
+        {
+          "title": "Je rechten",
+          "text": "Je kunt vragen welke gegevens we van je hebben, en ze laten verbeteren of verwijderen. Stuur daarvoor een e-mail. Je kunt ook een klacht indienen bij de Autoriteit Persoonsgegevens."
+        }
       ]
     },
-    "notFound": { "metaTitle": "Pagina niet gevonden | MVG Studios", "metaDescription": "Deze pagina bestaat niet.", "title": "Deze scène zit niet in de film.", "text": "De pagina bestaat niet of is verplaatst.", "button": "Naar de homepage" },
-    "footer": { "contact": "Contact", "pages": "Pagina's", "follow": "Volgen", "privacy": "Privacyverklaring" }
+    "notFound": {
+      "metaTitle": "Pagina niet gevonden | MVG Studios",
+      "metaDescription": "Deze pagina bestaat niet.",
+      "title": "Deze scène zit niet in de film.",
+      "text": "De pagina bestaat niet of is verplaatst.",
+      "button": "Naar de homepage"
+    },
+    "footer": {
+      "contact": "Contact",
+      "pages": "Pagina's",
+      "follow": "Volgen",
+      "privacy": "Privacyverklaring"
+    },
+    "montage": {
+      "title": "{shots} shots, {seconds} seconden.",
+      "text": "Dit is de montage uit Een jaar in één tas. Sleep over de tijdlijn en bekijk elke overgang.",
+      "range": "Tijdlijn van de montage",
+      "shot": "Shot {n} van {total}",
+      "play": "Speel montage af",
+      "pause": "Pauzeer montage",
+      "alt": "Montage van beelden uit Een jaar in één tas"
+    },
+    "film": {
+      "next": "Volgende film",
+      "stills": "Beelden uit de film"
+    }
   },
   "en": {
-    "nav": { "work": "Work", "services": "Services", "about": "About", "contact": "Contact", "menu": "Menu", "close": "Close", "skip": "Skip to content", "home": "MVG Studios, go to homepage" },
-    "actions": { "start": "Tell us about your project", "watch": "Watch the film", "allServices": "All services", "about": "About the studio", "request": "Request this", "pause": "Pause footage", "play": "Play footage", "closeFilm": "Close the film", "youtube": "Watch on YouTube" },
+    "nav": {
+      "work": "Work",
+      "services": "Services",
+      "about": "About",
+      "contact": "Contact",
+      "menu": "Menu",
+      "close": "Close",
+      "skip": "Skip to content",
+      "home": "MVG Studios, go to homepage"
+    },
+    "actions": {
+      "start": "Tell us about your project",
+      "watch": "Watch the film",
+      "allServices": "All services",
+      "about": "About the studio",
+      "request": "Request this",
+      "pause": "Pause footage",
+      "play": "Play footage",
+      "closeFilm": "Close the film",
+      "youtube": "Watch on YouTube",
+      "more": "About this film"
+    },
     "home": {
       "metaTitle": "MVG Studios | Event and corporate video production",
       "metaDescription": "MVG Studios makes aftermovies, event films, corporate films and social video. An independent video production studio based in Amsterdam.",
       "title": "The best stories don’t follow a script.",
       "text": "MVG Studios films events, companies and the people who make them. Based in Amsterdam, on location wherever it happens.",
-      "heroAlt": "A man cheers with both arms in the air among an applauding crowd",
+      "heroAlt": "Footage from a film: a welder at work, an audience in a hall, a flight under a bridge and a ship on the Rhine",
       "servicesTitle": "One moment, every format.",
       "servicesText": "Choose what you want to make and see what happens to the frame.",
       "processTitle": "From conversation to film",
       "process": [
-        { "title": "Conversation", "text": "You tell us what happens on the day and who should see the film. We tell you what we will shoot and why." },
-        { "title": "Shoot", "text": "We arrive prepared and stay small where we can. That way people stay themselves on camera." },
-        { "title": "Edit", "text": "We find the story in the footage and deliver the film in the formats you need." }
-      ]
+        {
+          "title": "Conversation",
+          "text": "You tell us what happens on the day and who should see the film. We tell you what we will shoot and why."
+        },
+        {
+          "title": "Shoot",
+          "text": "We arrive prepared and stay small where we can. That way people stay themselves on camera."
+        },
+        {
+          "title": "Edit",
+          "text": "We find the story in the footage and deliver the film in the formats you need."
+        }
+      ],
+      "heroCredit": "Footage from Een jaar in één tas"
     },
-    "cta": { "title": "Which moment do you want to keep?", "text": "A date and an idea are enough to get started." },
+    "cta": {
+      "title": "Which moment do you want to keep?",
+      "text": "A date and an idea are enough to get started."
+    },
     "work": {
       "metaTitle": "Work | MVG Studios",
       "metaDescription": "Films by MVG Studios, including Gevormd door Druk: a documentary portrait of three young professionals on their way to WorldSkills 2025.",
       "title": "Work",
       "text": "Films about real people, at the moment that counts.",
       "makers": "Made by",
-      "length": "Length",
       "year": "Year",
-      "for": "Context"
+      "for": "Context",
+      "kind": "Type of film"
     },
     "services": {
       "metaTitle": "Services: aftermovie, corporate film, commercial, social | MVG Studios",
@@ -184,11 +391,44 @@
       "text": "Events and corporate films are our core. We make commercials and social video with the same care.",
       "suited": "Suited to",
       "items": [
-        { "id": "event", "ratio": "2.39:1", "title": "Aftermovie and event film", "short": "The atmosphere, the people and the moments it was all about.", "long": "An event film is about energy and emotion. We prepare the day, watch for what really happens on location and edit a film that shows not only what was there, but how it felt.", "suited": "Festivals, conferences, competitions, openings and staff parties" },
-        { "id": "corporate", "ratio": "16:9", "title": "Corporate film", "short": "Give your organisation a recognisable face and a story that sticks.", "long": "From brand film and company story to interview and internal communication. We build each production around who is watching, what they should remember and where the film will be seen.", "suited": "Websites, recruitment, presentations and internal communication" },
-        { "id": "commercial", "ratio": "4:5", "title": "Commercial", "short": "One idea for your product, service or campaign, clearly told.", "long": "A campaign film has little time. So we choose one idea, work it out in advance and leave out everything that does not serve it.", "suited": "Product launches, campaigns and online advertising" },
-        { "id": "social", "ratio": "9:16", "title": "Social video", "short": "Short vertical video for the place where your audience already looks.", "long": "Social video is not a crop of leftovers. We plan for vertical framing, a strong first shot and viewers with the sound off while we are still shooting.", "suited": "Instagram, TikTok, YouTube Shorts and LinkedIn" }
-      ]
+        {
+          "id": "event",
+          "ratio": "2.39:1",
+          "title": "Aftermovie and event film",
+          "short": "The atmosphere, the people and the moments it was all about.",
+          "long": "An event film is about energy and emotion. We prepare the day, watch for what really happens on location and edit a film that shows not only what was there, but how it felt.",
+          "suited": "Festivals, conferences, competitions, openings and staff parties",
+          "clip": "dienst-event"
+        },
+        {
+          "id": "corporate",
+          "ratio": "16:9",
+          "title": "Corporate film",
+          "short": "Give your organisation a recognisable face and a story that sticks.",
+          "long": "From brand film and company story to interview and internal communication. We build each production around who is watching, what they should remember and where the film will be seen.",
+          "suited": "Websites, recruitment, presentations and internal communication",
+          "clip": "dienst-bedrijf"
+        },
+        {
+          "id": "commercial",
+          "ratio": "4:5",
+          "title": "Commercial",
+          "short": "One idea for your product, service or campaign, clearly told.",
+          "long": "A campaign film has little time. So we choose one idea, work it out in advance and leave out everything that does not serve it.",
+          "suited": "Product launches, campaigns and online advertising",
+          "clip": "dienst-commercial"
+        },
+        {
+          "id": "social",
+          "ratio": "9:16",
+          "title": "Social video",
+          "short": "Short vertical video for the place where your audience already looks.",
+          "long": "Social video is not a crop of leftovers. We plan for vertical framing, a strong first shot and viewers with the sound off while we are still shooting.",
+          "suited": "Instagram, TikTok, YouTube Shorts and LinkedIn",
+          "clip": "dienst-social"
+        }
+      ],
+      "credit": "The moving images on this page come from Een jaar in één tas, made at Partners in Beeld."
     },
     "about": {
       "metaTitle": "About the studio | MVG Studios",
@@ -210,13 +450,35 @@
       "title": "Tell us about your project",
       "text": "Still working out the details? That’s fine. A date and an idea are enough to get started.",
       "direct": "Rather send an email?",
-      "name": "Name", "company": "Company or organisation", "email": "Email address", "phone": "Phone number", "type": "What do you want to make?", "choose": "Choose an option", "unsure": "Not sure yet", "date": "Date of the event or shoot", "budget": "Budget", "message": "What is it about?", "messageHint": "What happens, where is it and who should see the film?", "optional": "optional",
-      "budgets": ["Rather not say", "Up to €1,000", "€1,000 to €2,500", "€2,500 to €5,000", "€5,000 to €10,000", "More than €10,000"],
+      "name": "Name",
+      "company": "Company or organisation",
+      "email": "Email address",
+      "phone": "Phone number",
+      "type": "What do you want to make?",
+      "choose": "Choose an option",
+      "unsure": "Not sure yet",
+      "date": "Date of the event or shoot",
+      "budget": "Budget",
+      "message": "What is it about?",
+      "messageHint": "What happens, where is it and who should see the film?",
+      "optional": "optional",
+      "budgets": [
+        "Rather not say",
+        "Up to €1,000",
+        "€1,000 to €2,500",
+        "€2,500 to €5,000",
+        "€5,000 to €10,000",
+        "More than €10,000"
+      ],
       "privacy": "We only use your details to reply. Read the",
       "privacyLink": "privacy statement",
-      "submit": "Send request", "sending": "Sending your request",
-      "sentTitle": "Your request has been sent", "sentText": "We will reply to the email address you entered.",
-      "fallbackTitle": "The website can’t send this right now", "fallbackText": "Your text is not lost. Open it in your email app and send it from there.", "fallbackButton": "Open as email",
+      "submit": "Send request",
+      "sending": "Sending your request",
+      "sentTitle": "Your request has been sent",
+      "sentText": "We will reply to the email address you entered.",
+      "fallbackTitle": "The website can’t send this right now",
+      "fallbackText": "Your text is not lost. Open it in your email app and send it from there.",
+      "fallbackButton": "Open as email",
       "subject": "Request"
     },
     "privacy": {
@@ -224,14 +486,53 @@
       "metaDescription": "Which data MVG Studios processes through this website, and why.",
       "title": "Privacy statement",
       "sections": [
-        { "title": "Contact form", "text": "When you fill in the form, we receive your name, email address, message and anything else you choose to enter. We use it to reply to your request and do not sell it. The message reaches us as an email, through our email provider." },
-        { "title": "How long we keep data", "text": "We keep your message for as long as we need it to handle your request. If it becomes an assignment, statutory retention periods for our records apply as well." },
-        { "title": "Films via YouTube", "text": "Some films are hosted on YouTube. They only load when you press play. From that moment your browser connects to YouTube, which then receives data such as your IP address and may set cookies. We use the privacy-enhanced version of the player." },
-        { "title": "Cookies and statistics", "text": "This website sets no cookies of its own and uses no trackers. The hosting provider, Vercel, processes technical data such as your IP address to display and secure the site." },
-        { "title": "Your rights", "text": "You can ask which data we hold about you, and have it corrected or deleted. Send us an email to do so. You can also file a complaint with the Dutch Data Protection Authority." }
+        {
+          "title": "Contact form",
+          "text": "When you fill in the form, we receive your name, email address, message and anything else you choose to enter. We use it to reply to your request and do not sell it. The message reaches us as an email, through our email provider."
+        },
+        {
+          "title": "How long we keep data",
+          "text": "We keep your message for as long as we need it to handle your request. If it becomes an assignment, statutory retention periods for our records apply as well."
+        },
+        {
+          "title": "Films via YouTube",
+          "text": "Some films are hosted on YouTube. They only load when you press play. From that moment your browser connects to YouTube, which then receives data such as your IP address and may set cookies. We use the privacy-enhanced version of the player."
+        },
+        {
+          "title": "Cookies and statistics",
+          "text": "This website sets no cookies of its own and uses no trackers. The hosting provider, Vercel, processes technical data such as your IP address to display and secure the site."
+        },
+        {
+          "title": "Your rights",
+          "text": "You can ask which data we hold about you, and have it corrected or deleted. Send us an email to do so. You can also file a complaint with the Dutch Data Protection Authority."
+        }
       ]
     },
-    "notFound": { "metaTitle": "Page not found | MVG Studios", "metaDescription": "This page does not exist.", "title": "This scene isn’t in the film.", "text": "The page does not exist or has moved.", "button": "Go to homepage" },
-    "footer": { "contact": "Contact", "pages": "Pages", "follow": "Follow", "privacy": "Privacy statement" }
+    "notFound": {
+      "metaTitle": "Page not found | MVG Studios",
+      "metaDescription": "This page does not exist.",
+      "title": "This scene isn’t in the film.",
+      "text": "The page does not exist or has moved.",
+      "button": "Go to homepage"
+    },
+    "footer": {
+      "contact": "Contact",
+      "pages": "Pages",
+      "follow": "Follow",
+      "privacy": "Privacy statement"
+    },
+    "montage": {
+      "title": "{shots} shots, {seconds} seconds.",
+      "text": "This is the edit from Een jaar in één tas. Drag along the timeline and look at every cut.",
+      "range": "Timeline of the edit",
+      "shot": "Shot {n} of {total}",
+      "play": "Play the edit",
+      "pause": "Pause the edit",
+      "alt": "Edited footage from Een jaar in één tas"
+    },
+    "film": {
+      "next": "Next film",
+      "stills": "Stills from the film"
+    }
   }
 }

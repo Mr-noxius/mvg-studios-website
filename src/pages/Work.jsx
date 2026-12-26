@@ -12,7 +12,7 @@ export default function Work() {
         <p>{t.work.text}</p>
       </div>
       <div className="projects">
-        {projects.map((project) => <Project key={project.id} project={project} detailed />)}
+        {projects.map((project) => <Project key={project.id} project={project} />)}
       </div>
       <CallToAction />
     </>

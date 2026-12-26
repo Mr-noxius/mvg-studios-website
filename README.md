@@ -19,16 +19,26 @@ Alle teksten en projecten staan in `src/content.json`. Pas het bestand direct aa
 |---|---|
 | `instagram`, `vimeo`, `linkedin` | Volledige link. Leeg: niet zichtbaar |
 | `phone`, `legalName`, `address`, `kvk`, `btw` | Verschijnt in de footer zodra het is ingevuld |
-| `heroImage` | Naam van het openingsbeeld in `public/media` |
-| `heroVideo` | Bijvoorbeeld `/media/showreel.mp4`. Speelt zonder geluid als lus op de homepage |
+| `heroImage` | Naam van het openingsbeeld in `public/media`, gelijk aan het eerste beeld van de video |
+| `heroVideo`, `heroVideoSmall` | Lus zonder geluid op de homepage, voor desktop en telefoon. Leeg: alleen het beeld |
+| `heroFilm` | `id` van de film die de knop bovenaan opent |
+| `guideImage` | Beeld in het formaatkader op de homepage |
 
 ### Project toevoegen
 
 1. Zet twee versies van een still (16:9) in `public/media`: `naam-1280.webp` en `naam-640.webp`.
 2. Voeg een project toe aan `projects`. `youtubeId` is het deel na `v=` in de YouTube-link. Staat de film niet op YouTube, zet hem dan in `public/media` en vul `video` in, bijvoorbeeld `/media/film.mp4`. `duration` is `minuten:seconden` en `published` is `jjjj-mm-dd`.
-3. De eerste twee projecten in de lijst staan op de homepage. Het eerste hoort bij de knop bovenaan.
+3. Zet extra beelden in `stills`. Elke film krijgt vanzelf een eigen pagina op `/work/<id>`. Voor het deelbeeld maak je `public/og-<id>.jpg` (1200x630).
+4. De eerste twee projecten in de lijst staan op de homepage.
 
-Houd een `heroVideo` onder ongeveer 6 MB: 10 tot 15 seconden, 1920x1080, H.264, zonder geluidsspoor.
+### Bewegend beeld
+
+- Openingslus: 10 tot 15 seconden, H.264, zonder geluidsspoor, liefst onder 5 MB. De telefoonversie onder 2 MB.
+- Dienstclips: `public/media/<clip>.mp4` met `<clip>.webp` als eerste beeld. De naam staat bij elke dienst in `clip`.
+- Montagetijdlijn: `src/montages.json`. `cuts` zijn de starttijden van de shots in seconden, `strip` is een beeld van 2400x180 waarin elk shot zo breed is als het lang duurt. Geef de video elke 20 beelden een keyframe, anders hapert het slepen.
+- Beelden spelen alleen als ze in beeld zijn, en niet bij bezoekers die minder beweging of databesparing hebben ingesteld.
+
+De verscherpte beelden uit *Een jaar in één tas* komen van een Instagram-download in 640x360. Vervang ze zodra de originele export er is.
 
 ## Contactformulier
 

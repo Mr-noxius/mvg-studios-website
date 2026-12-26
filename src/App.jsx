@@ -1,7 +1,8 @@
 import { useEffect, useRef } from 'react';
 import { Routes, Route, useLocation } from 'react-router-dom';
 import { useSite } from './hooks';
-import { headFor, PAGES } from './site';
+import { allPages, headFor, pathFor } from './site';
+import { transitionReady } from './transition';
 import Header from './components/Header';
 import Footer from './components/Footer';
 import FilmPlayer from './components/FilmPlayer';
@@ -10,6 +11,7 @@ import Work from './pages/Work';
 import Services from './pages/Services';
 import About from './pages/About';
 import Contact from './pages/Contact';
+import Film from './pages/Film';
 import Privacy from './pages/Privacy';
 import NotFound from './pages/NotFound';
 
@@ -19,12 +21,13 @@ const ELEMENTS = {
   services: <Services />,
   about: <About />,
   contact: <Contact />,
+  film: <Film />,
   privacy: <Privacy />,
 };
 
 export default function App() {
   const { pathname } = useLocation();
-  const { lang, page, t } = useSite();
+  const { lang, page, project, t } = useSite();
   const main = useRef(null);
   const firstRender = useRef(true);
 
@@ -34,14 +37,15 @@ export default function App() {
       firstRender.current = false;
       return;
     }
-    const head = headFor(lang, page);
+    const head = headFor(lang, page, project);
     document.documentElement.lang = lang;
     document.title = head.title;
     document.querySelector('meta[name="description"]')?.setAttribute('content', head.description);
     if (head.canonical) document.querySelector('link[rel="canonical"]')?.setAttribute('href', head.canonical);
     window.scrollTo(0, 0);
     main.current?.focus({ preventScroll: true });
-  }, [pathname, lang, page]);
+    transitionReady();
+  }, [pathname, lang, page, project]);
 
   return (
     <FilmPlayer>
@@ -49,10 +53,10 @@ export default function App() {
       <Header />
       <main id="main" ref={main} tabIndex={-1}>
         <Routes>
-          {Object.entries(PAGES).flatMap(([key, slug]) => [
-            <Route key={key} path={`/${slug}`} element={ELEMENTS[key]} />,
-            <Route key={`en-${key}`} path={`/en/${slug}`} element={ELEMENTS[key]} />,
-          ])}
+          {allPages.flatMap(({ page: key, project: film }) => ['nl', 'en'].map((language) => {
+            const path = pathFor(language, key, film?.id);
+            return <Route key={path} path={path} element={ELEMENTS[key]} />;
+          }))}
           <Route path="*" element={<NotFound />} />
         </Routes>
       </main>

@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { useSite } from '../hooks';
 import CallToAction from '../components/CallToAction';
+import Clip from '../components/Clip';
 
 export default function Services() {
   const { t, to } = useSite();
@@ -14,8 +15,9 @@ export default function Services() {
       <div className="services light">
         {services.items.map((item) => (
           <section key={item.id} id={item.id} className="service">
-            <h2>{item.title}</h2>
-            <div>
+            <Clip name={item.clip} ratio={item.ratio} />
+            <div className="service-text">
+              <h2>{item.title}</h2>
               <p>{item.long}</p>
               <p className="service-suited"><strong>{services.suited}</strong> {item.suited}</p>
               <Link className="text-link" to={`${to('contact')}?type=${item.id}`} aria-label={`${t.actions.request}: ${item.title}`}>
@@ -24,6 +26,7 @@ export default function Services() {
             </div>
           </section>
         ))}
+        <p className="services-credit">{services.credit}</p>
       </div>
       <CallToAction />
     </>

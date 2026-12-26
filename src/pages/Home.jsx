@@ -1,9 +1,11 @@
 import { Link } from 'react-router-dom';
 import { useFilm, useSite } from '../hooks';
-import { projects } from '../site';
+import { montages, projects, site } from '../site';
 import CallToAction from '../components/CallToAction';
+import FilmLink from '../components/FilmLink';
 import FormatPicker from '../components/FormatPicker';
 import HeroMedia from '../components/HeroMedia';
+import Montage from '../components/Montage';
 import PlayIcon from '../components/PlayIcon';
 import Project from '../components/Project';
 
@@ -11,7 +13,7 @@ export default function Home() {
   const { t, to } = useSite();
   const openFilm = useFilm();
   const { home } = t;
-  const [featured] = projects;
+  const heroFilm = projects.find(({ id }) => id === site.heroFilm) ?? projects[0];
 
   return (
     <>
@@ -22,18 +24,21 @@ export default function Home() {
           <div className="hero-side">
             <p>{home.text}</p>
             <div className="actions">
-              <button type="button" className="button" onClick={() => openFilm(featured)}>
+              <button type="button" className="button" onClick={() => openFilm(heroFilm)}>
                 <PlayIcon /> {t.actions.watch}
               </button>
               <Link className="text-link" to={to('contact')}>{t.actions.start}</Link>
             </div>
           </div>
+          {site.heroVideo && <FilmLink project={heroFilm} className="hero-credit">{home.heroCredit}</FilmLink>}
         </div>
       </section>
 
       <section className="projects section-film">
         {projects.slice(0, 2).map((project) => <Project key={project.id} project={project} />)}
       </section>
+
+      {montages[heroFilm.id] && <Montage id={heroFilm.id} />}
 
       <section className="section light">
         <div className="section-head">
