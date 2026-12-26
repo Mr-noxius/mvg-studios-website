@@ -25,17 +25,25 @@ export default function FilmPlayer({ children }) {
         {film && (
           <div className="film-inner">
             <div className="film-frame">
-              <iframe
-                src={`https://www.youtube-nocookie.com/embed/${film.youtubeId}?autoplay=1&rel=0`}
-                title={film.title}
-                allow="autoplay; encrypted-media; fullscreen; picture-in-picture"
-                allowFullScreen
-              />
+              {film.video ? (
+                <video src={film.video} poster={`/media/${film.image}-1280.webp`} aria-label={film.title} controls autoPlay playsInline />
+              ) : (
+                <iframe
+                  src={`https://www.youtube-nocookie.com/embed/${film.youtubeId}?autoplay=1&rel=0`}
+                  title={film.title}
+                  allow="autoplay; encrypted-media; fullscreen; picture-in-picture"
+                  allowFullScreen
+                />
+              )}
             </div>
             <div className="film-bar">
-              <a href={`https://www.youtube.com/watch?v=${film.youtubeId}`} target="_blank" rel="noopener">
-                {t.actions.youtube}
-              </a>
+              {film.youtubeId ? (
+                <a href={`https://www.youtube.com/watch?v=${film.youtubeId}`} target="_blank" rel="noopener">
+                  {t.actions.youtube}
+                </a>
+              ) : (
+                <span>{film.title}</span>
+              )}
               <button type="button" className="button" onClick={() => dialog.current.close()}>
                 {t.actions.closeFilm}
               </button>

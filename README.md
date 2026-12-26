@@ -25,8 +25,8 @@ Alle teksten en projecten staan in `src/content.json`. Pas het bestand direct aa
 ### Project toevoegen
 
 1. Zet twee versies van een still (16:9) in `public/media`: `naam-1280.webp` en `naam-640.webp`.
-2. Voeg een project toe aan `projects`. `youtubeId` is het deel na `v=` in de YouTube-link, `duration` is `minuten:seconden`, `published` is `jjjj-mm-dd`.
-3. Het eerste project in de lijst staat op de homepage.
+2. Voeg een project toe aan `projects`. `youtubeId` is het deel na `v=` in de YouTube-link. Staat de film niet op YouTube, zet hem dan in `public/media` en vul `video` in, bijvoorbeeld `/media/film.mp4`. `duration` is `minuten:seconden` en `published` is `jjjj-mm-dd`.
+3. De eerste twee projecten in de lijst staan op de homepage. Het eerste hoort bij de knop bovenaan.
 
 Houd een `heroVideo` onder ongeveer 6 MB: 10 tot 15 seconden, 1920x1080, H.264, zonder geluidsspoor.
 

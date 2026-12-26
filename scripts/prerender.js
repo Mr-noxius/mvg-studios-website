@@ -38,7 +38,9 @@ const videos = (lang) => projects.map((project) => {
     thumbnailUrl: `${site.url}/media/${project.image}-1280.webp`,
     uploadDate: project.published,
     duration: `PT${Number(minutes)}M${Number(seconds)}S`,
-    embedUrl: `https://www.youtube-nocookie.com/embed/${project.youtubeId}`,
+    ...(project.video
+      ? { contentUrl: site.url + project.video }
+      : { embedUrl: `https://www.youtube-nocookie.com/embed/${project.youtubeId}` }),
   };
 });
 

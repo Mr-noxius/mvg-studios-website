@@ -38,6 +38,28 @@
         "text": "Three young professionals, three disciplines, one dream. The film follows pastry chef Maud van Dijk, baker Max van Nieuwaal and CAD draughtsman Noud Meesen on their way to Skills The Finals and WorldSkills 2025. In Dutch.",
         "alt": "Two women being interviewed in an empty event hall, with large screens behind them"
       }
+    },
+    {
+      "id": "partners-in-beeld",
+      "title": "Een jaar in één tas",
+      "year": "2026",
+      "video": "/media/partners-in-beeld.mp4",
+      "published": "2026-12-24",
+      "duration": "1:55",
+      "image": "partners-in-beeld",
+      "makers": "Menno van Gils bij Partners in Beeld",
+      "nl": {
+        "kind": "Eindejaarsfilm",
+        "context": "Partners in Beeld",
+        "text": "Een cameratas gaat open en een jaar aan opdrachten komt voorbij: van bouwplaats en rivier tot congreszaal. Gemaakt bij Partners in Beeld, als bedankje aan hun klanten.",
+        "alt": "Close-up van de cameralenzen van een drone in het donker"
+      },
+      "en": {
+        "kind": "End-of-year film",
+        "context": "Partners in Beeld",
+        "text": "A camera bag opens and a year of assignments passes by, from building site and river to conference hall. Made at Partners in Beeld, as a thank-you to their clients.",
+        "alt": "Close-up of a drone's camera lenses in the dark"
+      }
     }
   ],
   "nl": {
@@ -67,7 +89,7 @@
       "makers": "Gemaakt door",
       "length": "Lengte",
       "year": "Jaar",
-      "for": "Rond"
+      "for": "Context"
     },
     "services": {
       "metaTitle": "Diensten: aftermovie, bedrijfsfilm, commercial, social | MVG Studios",
@@ -118,7 +140,7 @@
       "sections": [
         { "title": "Contactformulier", "text": "Vul je het formulier in, dan ontvangen we je naam, e-mailadres, bericht en wat je verder zelf invult. We gebruiken die gegevens om op je aanvraag te reageren en verkopen ze niet. Het bericht komt als e-mail bij ons binnen, via onze mailprovider." },
         { "title": "Hoe lang we gegevens bewaren", "text": "We bewaren je bericht zolang dat nodig is om je aanvraag te behandelen. Wordt het een opdracht, dan gelden ook de wettelijke bewaartermijnen voor de administratie." },
-        { "title": "Films via YouTube", "text": "Een film laadt pas als je op afspelen klikt. Vanaf dat moment maakt je browser verbinding met YouTube, dat dan gegevens zoals je IP-adres ontvangt en cookies kan plaatsen. We gebruiken de privacyvriendelijke versie van de speler." },
+        { "title": "Films via YouTube", "text": "Een deel van de films staat op YouTube. Zo'n film laadt pas als je op afspelen klikt. Vanaf dat moment maakt je browser verbinding met YouTube, dat dan gegevens zoals je IP-adres ontvangt en cookies kan plaatsen. We gebruiken de privacyvriendelijke versie van de speler." },
         { "title": "Cookies en statistieken", "text": "Deze website plaatst zelf geen cookies en gebruikt geen trackers. De hostingpartij, Vercel, verwerkt technische gegevens zoals je IP-adres om de site te tonen en te beveiligen." },
         { "title": "Je rechten", "text": "Je kunt vragen welke gegevens we van je hebben, en ze laten verbeteren of verwijderen. Stuur daarvoor een e-mail. Je kunt ook een klacht indienen bij de Autoriteit Persoonsgegevens." }
       ]
@@ -153,7 +175,7 @@
       "makers": "Made by",
       "length": "Length",
       "year": "Year",
-      "for": "About"
+      "for": "Context"
     },
     "services": {
       "metaTitle": "Services: aftermovie, corporate film, commercial, social | MVG Studios",
@@ -204,7 +226,7 @@
       "sections": [
         { "title": "Contact form", "text": "When you fill in the form, we receive your name, email address, message and anything else you choose to enter. We use it to reply to your request and do not sell it. The message reaches us as an email, through our email provider." },
         { "title": "How long we keep data", "text": "We keep your message for as long as we need it to handle your request. If it becomes an assignment, statutory retention periods for our records apply as well." },
-        { "title": "Films via YouTube", "text": "A film only loads when you press play. From that moment your browser connects to YouTube, which then receives data such as your IP address and may set cookies. We use the privacy-enhanced version of the player." },
+        { "title": "Films via YouTube", "text": "Some films are hosted on YouTube. They only load when you press play. From that moment your browser connects to YouTube, which then receives data such as your IP address and may set cookies. We use the privacy-enhanced version of the player." },
         { "title": "Cookies and statistics", "text": "This website sets no cookies of its own and uses no trackers. The hosting provider, Vercel, processes technical data such as your IP address to display and secure the site." },
         { "title": "Your rights", "text": "You can ask which data we hold about you, and have it corrected or deleted. Send us an email to do so. You can also file a complaint with the Dutch Data Protection Authority." }
       ]

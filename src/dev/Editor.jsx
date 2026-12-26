@@ -2,7 +2,7 @@ import { useState } from 'react';
 import content from '../content.json';
 
 const NEW_PROJECT = {
-  title: 'Nieuw project', year: String(new Date().getFullYear()), youtubeId: '', published: '', duration: '', image: 'juichen', makers: '',
+  title: 'Nieuw project', year: String(new Date().getFullYear()), youtubeId: '', video: '', published: '', duration: '', image: 'juichen', makers: '',
   nl: { kind: '', context: '', text: '', alt: '' },
   en: { kind: '', context: '', text: '', alt: '' },
 };

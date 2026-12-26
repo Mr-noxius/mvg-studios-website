@@ -31,8 +31,8 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="section-film">
-        <Project project={featured} />
+      <section className="projects section-film">
+        {projects.slice(0, 2).map((project) => <Project key={project.id} project={project} />)}
       </section>
 
       <section className="section light">

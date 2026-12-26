@@ -150,9 +150,11 @@ p { max-width: 62ch; text-wrap: pretty; }
 .hero-pause { position: absolute; z-index: 2; right: var(--gutter); top: var(--header); padding: 0.75rem 0; font-weight: 650; }
 
 /* Projects */
-.section-film { padding-block: var(--space); }
 .projects { display: grid; gap: var(--space); padding-bottom: var(--space); }
+.section-film { padding-top: var(--space); }
 .project { display: grid; grid-template-columns: 2fr 1fr; align-items: end; gap: 2.5rem clamp(2rem, 4vw, 4rem); padding-right: var(--gutter); }
+.project:nth-child(even) { grid-template-columns: 1fr 2fr; padding: 0 0 0 var(--gutter); }
+.project:nth-child(even) .project-text { order: -1; }
 .project-frame { position: relative; display: block; width: 100%; text-align: left; }
 .project-frame img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
 .project-frame:focus-visible { outline-offset: -6px; outline-color: var(--beige); }
@@ -253,7 +255,8 @@ p { max-width: 62ch; text-wrap: pretty; }
 .film { width: min(100vw, 82rem); max-width: none; max-height: none; margin: auto; padding: 0 var(--gutter); border: 0; background: none; color: var(--white); }
 .film::backdrop, .menu::backdrop { background: rgb(17 17 17 / 0.95); }
 .film-frame { width: min(100%, (100dvh - 9rem) * 16 / 9); margin-inline: auto; aspect-ratio: 16 / 9; background: #000; }
-.film-frame iframe { display: block; width: 100%; height: 100%; border: 0; }
+.film-inner:has(video) { max-width: 60rem; margin-inline: auto; }
+.film-frame :is(iframe, video) { display: block; width: 100%; height: 100%; border: 0; }
 .film-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; padding-top: 1.25rem; }
 body:has(dialog[open]) { overflow: hidden; }
 
@@ -289,7 +292,8 @@ body:has(dialog[open]) { overflow: hidden; }
   .hero-media img, .hero-media video { object-position: 66% 0; }
   .hero-media::after { background: linear-gradient(to top, var(--black), rgb(17 17 17 / 0.55) 22%, transparent 48%), linear-gradient(to bottom, rgb(17 17 17 / 0.6), transparent 7rem); }
 
-  .project, .about { grid-template-columns: 1fr; padding-right: 0; }
+  .project, .project:nth-child(even), .about { grid-template-columns: 1fr; padding-inline: 0; }
+  .project:nth-child(even) .project-text { order: 0; }
   .project-text, .about-text { padding-inline: var(--gutter); }
   .section-head, .cta, .page-head, .service, .crew, .contact { grid-template-columns: 1fr; }
 
