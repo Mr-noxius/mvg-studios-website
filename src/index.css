@@ -303,7 +303,7 @@ p { max-width: 62ch; text-wrap: pretty; }
 .film { width: min(100vw, 82rem); max-width: none; max-height: none; margin: auto; padding: 0 var(--gutter); border: 0; background: none; color: var(--white); }
 .film::backdrop, .menu::backdrop { background: rgb(17 17 17 / 0.95); }
 .film-frame { width: min(100%, (100dvh - 9rem) * 16 / 9); margin-inline: auto; aspect-ratio: 16 / 9; background: #000; }
-.film-inner:has(video) { max-width: 60rem; margin-inline: auto; }
+.film-inner:has(video) { max-width: 72rem; margin-inline: auto; }
 .film-frame :is(iframe, video) { display: block; width: 100%; height: 100%; border: 0; }
 .film-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; padding-top: 1.25rem; }
 body:has(dialog[open]) { overflow: hidden; }
