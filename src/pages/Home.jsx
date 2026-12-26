@@ -1,71 +1,62 @@
-import React from 'react';
 import { Link } from 'react-router-dom';
-import { motion, useScroll, useTransform } from 'framer-motion';
-import { Play } from 'lucide-react';
-import contentData from '../content.json';
-import './Home.css';
+import { useFilm, useSite } from '../hooks';
+import { projects } from '../site';
+import CallToAction from '../components/CallToAction';
+import FormatPicker from '../components/FormatPicker';
+import HeroMedia from '../components/HeroMedia';
+import PlayIcon from '../components/PlayIcon';
+import Project from '../components/Project';
 
-const Home = () => {
-  const { scrollY } = useScroll();
-  const y1 = useTransform(scrollY, [0, 1000], [0, -150]);
-  const y2 = useTransform(scrollY, [0, 1000], [0, 200]);
-  const opacity = useTransform(scrollY, [0, 300], [1, 0]);
-
-  const { home } = contentData;
+export default function Home() {
+  const { t, to } = useSite();
+  const openFilm = useFilm();
+  const { home } = t;
+  const [featured] = projects;
 
   return (
-    <div className="home-page">
-      {/* Background Deep Glows */}
-      <div className="ambient-glow glow-top-right" />
-      <div className="ambient-glow glow-bottom-left" />
-
-      <section className="hero-editorial">
-        <motion.div 
-          className="container hero-content-editorial"
-          style={{ opacity, y: y1 }}
-        >
-          <div className="hero-grid">
-            <h1 className="massive-title">
-              {home.titleLine1} <br/>
-              <span className="text-outline">{home.titleLine2}</span> {home.titleLine3} <br/>
-              {home.titleLine4} <br/>
-              <span className="text-outline">{home.titleLine5}</span> {home.titleLine6}
-            </h1>
-            
-            <div className="hero-meta">
-              <p className="hero-desc">
-                {home.description}
-              </p>
-              <div className="hero-actions">
-                <Link to="/work" className="btn-modern">Explore Work <Play size={16} /></Link>
-              </div>
+    <>
+      <section className="hero">
+        <div className="hero-media"><HeroMedia /></div>
+        <div className="hero-text">
+          <h1>{home.title}</h1>
+          <div className="hero-side">
+            <p>{home.text}</p>
+            <div className="actions">
+              <button type="button" className="button" onClick={() => openFilm(featured)}>
+                <PlayIcon /> {t.actions.watch}
+              </button>
+              <Link className="text-link" to={to('contact')}>{t.actions.start}</Link>
             </div>
-          </div>
-        </motion.div>
-
-        {/* Floating asymmetric showcase videos */}
-        <motion.div className="floating-video vid-1" style={{ y: y2 }}>
-          <img src={home.vid1} alt="Showcase 1" />
-        </motion.div>
-        
-        <motion.div className="floating-video vid-2" style={{ y: y1 }}>
-          <img src={home.vid2} alt="Showcase 2" />
-        </motion.div>
-      </section>
-
-      {/* Brief Manifesto Section */}
-      <section className="manifesto-section container">
-        <div className="manifesto-content">
-          <h2 className="manifesto-text">
-            WE BELIEVE IN <span className="text-gradient">{home.manifestoBold}</span>. NO SCRIPTS. JUST THE PUREST FORM OF <span className="text-secondary">{home.manifestoSecondary}</span> CAPTURED IN REAL-TIME.
-          </h2>
-          <div className="manifesto-footer">
-            <Link to="/about" className="link-underline">Meet the Visionaries</Link>
           </div>
         </div>
       </section>
-    </div>
-  );
-};
 
-export default Home;
+      <section className="section-film">
+        <Project project={featured} />
+      </section>
+
+      <section className="section light">
+        <div className="section-head">
+          <h2>{home.servicesTitle}</h2>
+          <p>{home.servicesText}</p>
+        </div>
+        <FormatPicker />
+      </section>
+
+      <section className="section">
+        <h2>{home.processTitle}</h2>
+        <ol className="process">
+          {home.process.map(({ title, text }) => (
+            <li key={title}>
+              <h3>{title}</h3>
+              <p>{text}</p>
+            </li>
+          ))}
+        </ol>
+        <Link className="text-link" to={to('about')}>{t.actions.about}</Link>
+      </section>
+
+      <CallToAction />
+    </>
+  );
+}

@@ -1,39 +1,215 @@
 {
-  "home": {
-    "titleLine1": "CAPTURE",
-    "titleLine2": "THE",
-    "titleLine3": "MOMENT.",
-    "titleLine4": "IGNITE",
-    "titleLine5": "THE",
-    "titleLine6": "STORY.",
-    "description": "The Best Stories Don’t Follow A Script. \n\nThey Unfold In Real Moments And are captured as they happen.",
-    "manifestoBold": "RAW EMOTION",
-    "manifestoSecondary": "VISUAL STORYTELLING",
-    "vid1": "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&q=80&w=800",
-    "vid2": "https://freerangestock.com/sample/179170/crowd-at-a-concert-with-lights-on-stage-illuminating-the-audience.jpg"
+  "site": {
+    "name": "MVG Studios",
+    "url": "https://mvgstudios.nl",
+    "email": "info@mvgstudios.nl",
+    "slogan": "VISUAL STORYTELLING FOR A BOLDER TOMORROW.",
+    "youtube": "https://www.youtube.com/@mvg_studi00",
+    "instagram": "",
+    "vimeo": "",
+    "linkedin": "",
+    "phone": "",
+    "legalName": "",
+    "address": "",
+    "kvk": "",
+    "btw": "",
+    "heroImage": "juichen",
+    "heroVideo": ""
   },
-  "work": {
-    "intro": "A curated collection of our most impactful stories across festivals, events and brands.",
-    "projects": [
-      {
-        "id": 1773695556024,
-        "title": "Skills Heroes x World Skills 2025",
-        "year": "2025",
-        "image": "https://img.youtube.com/vi/ON0dbVNKMvM/maxresdefault.jpg",
-        "youtubeLink": "https://www.youtube.com/embed/ON0dbVNKMvM"
+  "projects": [
+    {
+      "id": "gevormd-door-druk",
+      "title": "Gevormd door Druk",
+      "year": "2025",
+      "youtubeId": "ON0dbVNKMvM",
+      "published": "2026-01-20",
+      "duration": "17:55",
+      "image": "interview",
+      "makers": "Menno van Gils, Eefje van Someren, Meinte Vermeijden",
+      "nl": {
+        "kind": "Documentair portret",
+        "context": "Skills Heroes x WorldSkills 2025",
+        "text": "Drie jonge vakmensen, drie disciplines, één droom. De film volgt patissier Maud van Dijk, boulanger Max van Nieuwaal en CAD-tekenaar Noud Meesen op weg naar Skills The Finals en WorldSkills 2025.",
+        "alt": "Twee vrouwen worden geïnterviewd in een lege evenementenzaal, met grote schermen achter hen"
+      },
+      "en": {
+        "kind": "Documentary portrait",
+        "context": "Skills Heroes x WorldSkills 2025",
+        "text": "Three young professionals, three disciplines, one dream. The film follows pastry chef Maud van Dijk, baker Max van Nieuwaal and CAD draughtsman Noud Meesen on their way to Skills The Finals and WorldSkills 2025. In Dutch.",
+        "alt": "Two women being interviewed in an empty event hall, with large screens behind them"
       }
-    ]
+    }
+  ],
+  "nl": {
+    "nav": { "work": "Werk", "services": "Diensten", "about": "Over", "contact": "Contact", "menu": "Menu", "close": "Sluiten", "skip": "Naar de inhoud", "home": "MVG Studios, naar de homepage" },
+    "actions": { "start": "Vertel over je project", "watch": "Bekijk de film", "allServices": "Alle diensten", "about": "Over de studio", "request": "Vraag dit aan", "pause": "Pauzeer beeld", "play": "Speel beeld af", "closeFilm": "Sluit de film", "youtube": "Bekijk op YouTube" },
+    "home": {
+      "metaTitle": "MVG Studios | Videoproductie voor events en bedrijven",
+      "metaDescription": "MVG Studios maakt aftermovies, eventfilms, bedrijfsfilms en social video. Een onafhankelijke videoproductiestudio uit Amsterdam.",
+      "title": "De beste verhalen volgen geen script.",
+      "text": "MVG Studios filmt evenementen, bedrijven en de mensen die ze maken. Vanuit Amsterdam, op de plek waar het gebeurt.",
+      "heroAlt": "Een man juicht met beide armen in de lucht tussen een klappend publiek",
+      "servicesTitle": "Eén moment, elk formaat.",
+      "servicesText": "Kies wat je wilt maken en zie wat er met het beeld gebeurt.",
+      "processTitle": "Van gesprek tot film",
+      "process": [
+        { "title": "Gesprek", "text": "Jij vertelt wat er op de dag gebeurt en wie de film moet zien. Wij vertellen wat we filmen en waarom." },
+        { "title": "Draaien", "text": "We komen voorbereid op locatie en blijven klein waar dat kan. Zo blijven mensen zichzelf voor de camera." },
+        { "title": "Montage", "text": "We zoeken het verhaal in het materiaal en leveren de film op in de formaten die je nodig hebt." }
+      ]
+    },
+    "cta": { "title": "Welk moment wil je bewaren?", "text": "Een datum en een idee zijn genoeg om te beginnen." },
+    "work": {
+      "metaTitle": "Werk | MVG Studios",
+      "metaDescription": "Films van MVG Studios, waaronder Gevormd door Druk: een documentair portret van drie jonge vakmensen op weg naar WorldSkills 2025.",
+      "title": "Werk",
+      "text": "Films over echte mensen, op het moment dat het erom gaat.",
+      "makers": "Gemaakt door",
+      "length": "Lengte",
+      "year": "Jaar",
+      "for": "Rond"
+    },
+    "services": {
+      "metaTitle": "Diensten: aftermovie, bedrijfsfilm, commercial, social | MVG Studios",
+      "metaDescription": "Aftermovies en eventfilms, bedrijfsfilms, commercials en social video. Lees wat MVG Studios voor je kan maken en vraag het direct aan.",
+      "title": "Diensten",
+      "text": "Events en bedrijfsfilms zijn de kern. Commercials en social video maken we met dezelfde aandacht.",
+      "suited": "Geschikt voor",
+      "items": [
+        { "id": "event", "ratio": "2.39:1", "title": "Aftermovie en eventfilm", "short": "De sfeer, de mensen en de momenten waar het om ging.", "long": "Een eventfilm draait om energie en emotie. We bereiden de dag voor, letten op locatie op wat er echt gebeurt en monteren een film die niet alleen laat zien wat er was, maar ook hoe het voelde.", "suited": "Festivals, congressen, wedstrijden, openingen en personeelsfeesten" },
+        { "id": "corporate", "ratio": "16:9", "title": "Bedrijfsfilm", "short": "Geef je organisatie een herkenbaar gezicht en een verhaal dat blijft hangen.", "long": "Van merkfilm en bedrijfsverhaal tot interview en interne communicatie. We bouwen elke productie rond wie er kijkt, wat ze moeten onthouden en waar de film te zien is.", "suited": "Websites, werving, presentaties en interne communicatie" },
+        { "id": "commercial", "ratio": "4:5", "title": "Commercial", "short": "Eén idee voor je product, dienst of campagne, helder in beeld.", "long": "Een campagnefilm heeft weinig tijd. Daarom kiezen we één idee, werken we het vooraf uit en houden we alles weg wat er niet aan bijdraagt.", "suited": "Productlanceringen, campagnes en online advertenties" },
+        { "id": "social", "ratio": "9:16", "title": "Social video", "short": "Korte, staande video voor de plek waar je publiek al kijkt.", "long": "Social video is geen bijgesneden restmateriaal. We houden tijdens het draaien al rekening met staand beeld, een sterk eerste shot en kijkers die het geluid uit hebben.", "suited": "Instagram, TikTok, YouTube Shorts en LinkedIn" }
+      ]
+    },
+    "about": {
+      "metaTitle": "Over de studio | MVG Studios",
+      "metaDescription": "MVG Studios is de onafhankelijke videostudio van Menno van Gils in Amsterdam. Klein van opzet, met extra crew als een productie daarom vraagt.",
+      "title": "Een kleine studio met een eigen blik.",
+      "body": [
+        "MVG Studios is de onafhankelijke videostudio van Menno van Gils. Vanuit Amsterdam maken we films voor evenementen, organisaties en merken.",
+        "Het begon met de chaos van live events. Daar leer je kijken: het beste moment komt nooit twee keer en vraagt niet of je klaar bent.",
+        "Die manier van werken nemen we mee naar een bedrijfsfilm of interview. Een sterke film laat niet alleen zien wat er gebeurde, maar ook waarom het ertoe deed."
+      ],
+      "crewTitle": "Klein als het kan, groter als het moet",
+      "crewText": "Je hebt één vast aanspreekpunt. Vraagt een productie om extra camera's, geluid of licht, dan stellen we de crew samen en bespreken we dat vooraf met je.",
+      "caption": "Beeld uit Gevormd door Druk",
+      "imageAlt": "Een man met bril steekt lachend zijn vuist op in fel podiumlicht"
+    },
+    "contact": {
+      "metaTitle": "Contact | MVG Studios",
+      "metaDescription": "Plan een videoproductie met MVG Studios. Vertel over je event, bedrijfsfilm of campagne via het formulier of mail info@mvgstudios.nl.",
+      "title": "Vertel over je project",
+      "text": "Nog niet alles rond? Geen probleem. Een datum en een idee zijn genoeg om te beginnen.",
+      "direct": "Liever direct mailen?",
+      "name": "Naam", "company": "Bedrijf of organisatie", "email": "E-mailadres", "phone": "Telefoonnummer", "type": "Wat wil je maken?", "choose": "Maak een keuze", "unsure": "Weet ik nog niet", "date": "Datum van het event of de draaidag", "budget": "Budget", "message": "Waar gaat het over?", "messageHint": "Wat gebeurt er, waar is het en wie moet de film zien?", "optional": "niet verplicht",
+      "budgets": ["Zeg ik liever niet", "Tot € 1.000", "€ 1.000 tot € 2.500", "€ 2.500 tot € 5.000", "€ 5.000 tot € 10.000", "Meer dan € 10.000"],
+      "privacy": "We gebruiken je gegevens alleen om te reageren. Lees de",
+      "privacyLink": "privacyverklaring",
+      "submit": "Verstuur aanvraag", "sending": "Aanvraag wordt verstuurd",
+      "sentTitle": "Je aanvraag is verstuurd", "sentText": "We reageren op het e-mailadres dat je hebt ingevuld.",
+      "fallbackTitle": "Versturen lukt nu niet via de website", "fallbackText": "Je tekst is niet kwijt. Open hem in je mailprogramma en verstuur hem van daaruit.", "fallbackButton": "Open als e-mail",
+      "subject": "Aanvraag"
+    },
+    "privacy": {
+      "metaTitle": "Privacyverklaring | MVG Studios",
+      "metaDescription": "Welke gegevens MVG Studios via deze website verwerkt, en waarom.",
+      "title": "Privacy\u00adverklaring",
+      "sections": [
+        { "title": "Contactformulier", "text": "Vul je het formulier in, dan ontvangen we je naam, e-mailadres, bericht en wat je verder zelf invult. We gebruiken die gegevens om op je aanvraag te reageren en verkopen ze niet. Het bericht komt als e-mail bij ons binnen, via onze mailprovider." },
+        { "title": "Hoe lang we gegevens bewaren", "text": "We bewaren je bericht zolang dat nodig is om je aanvraag te behandelen. Wordt het een opdracht, dan gelden ook de wettelijke bewaartermijnen voor de administratie." },
+        { "title": "Films via YouTube", "text": "Een film laadt pas als je op afspelen klikt. Vanaf dat moment maakt je browser verbinding met YouTube, dat dan gegevens zoals je IP-adres ontvangt en cookies kan plaatsen. We gebruiken de privacyvriendelijke versie van de speler." },
+        { "title": "Cookies en statistieken", "text": "Deze website plaatst zelf geen cookies en gebruikt geen trackers. De hostingpartij, Vercel, verwerkt technische gegevens zoals je IP-adres om de site te tonen en te beveiligen." },
+        { "title": "Je rechten", "text": "Je kunt vragen welke gegevens we van je hebben, en ze laten verbeteren of verwijderen. Stuur daarvoor een e-mail. Je kunt ook een klacht indienen bij de Autoriteit Persoonsgegevens." }
+      ]
+    },
+    "notFound": { "metaTitle": "Pagina niet gevonden | MVG Studios", "metaDescription": "Deze pagina bestaat niet.", "title": "Deze scène zit niet in de film.", "text": "De pagina bestaat niet of is verplaatst.", "button": "Naar de homepage" },
+    "footer": { "contact": "Contact", "pages": "Pagina's", "follow": "Volgen", "privacy": "Privacyverklaring" }
   },
-  "about": {
-    "subtitle": "We don't shoot video. We capture visceral reaction.",
-    "body1": "MVG Studios was born from the chaos of live events and the need for authentic corporate storytelling. We believe the best moments are unscripted, raw, and fleeting. Our mission is to freeze those moments in time with cinematic precision.",
-    "body2": "Whether it's the drop at a massive music festival or the subtle human truth behind a global brand, we bring a high-end, futuristic editorial eye to everything we touch.",
-    "image": "https://images.unsplash.com/photo-1518135760377-a8905335af20?auto=format&fit=crop&q=80&w=800"
-  },
-  "contact": {
-    "mission": "Based in Amsterdam. Capturing stories globally. We take on a limited number of projects per year to ensure unparalleled cinematic quality.",
-    "email": "HELLO@MVGSTUDIOS.COM",
-    "instagram": "https://instagram.com",
-    "vimeo": "https://vimeo.com"
+  "en": {
+    "nav": { "work": "Work", "services": "Services", "about": "About", "contact": "Contact", "menu": "Menu", "close": "Close", "skip": "Skip to content", "home": "MVG Studios, go to homepage" },
+    "actions": { "start": "Tell us about your project", "watch": "Watch the film", "allServices": "All services", "about": "About the studio", "request": "Request this", "pause": "Pause footage", "play": "Play footage", "closeFilm": "Close the film", "youtube": "Watch on YouTube" },
+    "home": {
+      "metaTitle": "MVG Studios | Event and corporate video production",
+      "metaDescription": "MVG Studios makes aftermovies, event films, corporate films and social video. An independent video production studio based in Amsterdam.",
+      "title": "The best stories don’t follow a script.",
+      "text": "MVG Studios films events, companies and the people who make them. Based in Amsterdam, on location wherever it happens.",
+      "heroAlt": "A man cheers with both arms in the air among an applauding crowd",
+      "servicesTitle": "One moment, every format.",
+      "servicesText": "Choose what you want to make and see what happens to the frame.",
+      "processTitle": "From conversation to film",
+      "process": [
+        { "title": "Conversation", "text": "You tell us what happens on the day and who should see the film. We tell you what we will shoot and why." },
+        { "title": "Shoot", "text": "We arrive prepared and stay small where we can. That way people stay themselves on camera." },
+        { "title": "Edit", "text": "We find the story in the footage and deliver the film in the formats you need." }
+      ]
+    },
+    "cta": { "title": "Which moment do you want to keep?", "text": "A date and an idea are enough to get started." },
+    "work": {
+      "metaTitle": "Work | MVG Studios",
+      "metaDescription": "Films by MVG Studios, including Gevormd door Druk: a documentary portrait of three young professionals on their way to WorldSkills 2025.",
+      "title": "Work",
+      "text": "Films about real people, at the moment that counts.",
+      "makers": "Made by",
+      "length": "Length",
+      "year": "Year",
+      "for": "About"
+    },
+    "services": {
+      "metaTitle": "Services: aftermovie, corporate film, commercial, social | MVG Studios",
+      "metaDescription": "Aftermovies and event films, corporate films, commercials and social video. See what MVG Studios can make for you and request it directly.",
+      "title": "Services",
+      "text": "Events and corporate films are our core. We make commercials and social video with the same care.",
+      "suited": "Suited to",
+      "items": [
+        { "id": "event", "ratio": "2.39:1", "title": "Aftermovie and event film", "short": "The atmosphere, the people and the moments it was all about.", "long": "An event film is about energy and emotion. We prepare the day, watch for what really happens on location and edit a film that shows not only what was there, but how it felt.", "suited": "Festivals, conferences, competitions, openings and staff parties" },
+        { "id": "corporate", "ratio": "16:9", "title": "Corporate film", "short": "Give your organisation a recognisable face and a story that sticks.", "long": "From brand film and company story to interview and internal communication. We build each production around who is watching, what they should remember and where the film will be seen.", "suited": "Websites, recruitment, presentations and internal communication" },
+        { "id": "commercial", "ratio": "4:5", "title": "Commercial", "short": "One idea for your product, service or campaign, clearly told.", "long": "A campaign film has little time. So we choose one idea, work it out in advance and leave out everything that does not serve it.", "suited": "Product launches, campaigns and online advertising" },
+        { "id": "social", "ratio": "9:16", "title": "Social video", "short": "Short vertical video for the place where your audience already looks.", "long": "Social video is not a crop of leftovers. We plan for vertical framing, a strong first shot and viewers with the sound off while we are still shooting.", "suited": "Instagram, TikTok, YouTube Shorts and LinkedIn" }
+      ]
+    },
+    "about": {
+      "metaTitle": "About the studio | MVG Studios",
+      "metaDescription": "MVG Studios is the independent video studio of Menno van Gils in Amsterdam. Small by design, with extra crew when a production calls for it.",
+      "title": "A small studio with its own eye.",
+      "body": [
+        "MVG Studios is the independent video studio of Menno van Gils. From Amsterdam we make films for events, organisations and brands.",
+        "It started with the chaos of live events. They teach you to look: the best moment never comes twice and never asks if you are ready.",
+        "We bring that way of working to a corporate film or an interview. A strong film shows not only what happened, but why it mattered."
+      ],
+      "crewTitle": "Small when possible, bigger when needed",
+      "crewText": "You have one point of contact. If a production needs extra cameras, sound or lighting, we put the crew together and discuss it with you first.",
+      "caption": "Still from Gevormd door Druk",
+      "imageAlt": "A man wearing glasses raises his fist and smiles in bright stage light"
+    },
+    "contact": {
+      "metaTitle": "Contact | MVG Studios",
+      "metaDescription": "Plan a video production with MVG Studios. Tell us about your event, corporate film or campaign, or email info@mvgstudios.nl.",
+      "title": "Tell us about your project",
+      "text": "Still working out the details? That’s fine. A date and an idea are enough to get started.",
+      "direct": "Rather send an email?",
+      "name": "Name", "company": "Company or organisation", "email": "Email address", "phone": "Phone number", "type": "What do you want to make?", "choose": "Choose an option", "unsure": "Not sure yet", "date": "Date of the event or shoot", "budget": "Budget", "message": "What is it about?", "messageHint": "What happens, where is it and who should see the film?", "optional": "optional",
+      "budgets": ["Rather not say", "Up to €1,000", "€1,000 to €2,500", "€2,500 to €5,000", "€5,000 to €10,000", "More than €10,000"],
+      "privacy": "We only use your details to reply. Read the",
+      "privacyLink": "privacy statement",
+      "submit": "Send request", "sending": "Sending your request",
+      "sentTitle": "Your request has been sent", "sentText": "We will reply to the email address you entered.",
+      "fallbackTitle": "The website can’t send this right now", "fallbackText": "Your text is not lost. Open it in your email app and send it from there.", "fallbackButton": "Open as email",
+      "subject": "Request"
+    },
+    "privacy": {
+      "metaTitle": "Privacy statement | MVG Studios",
+      "metaDescription": "Which data MVG Studios processes through this website, and why.",
+      "title": "Privacy statement",
+      "sections": [
+        { "title": "Contact form", "text": "When you fill in the form, we receive your name, email address, message and anything else you choose to enter. We use it to reply to your request and do not sell it. The message reaches us as an email, through our email provider." },
+        { "title": "How long we keep data", "text": "We keep your message for as long as we need it to handle your request. If it becomes an assignment, statutory retention periods for our records apply as well." },
+        { "title": "Films via YouTube", "text": "A film only loads when you press play. From that moment your browser connects to YouTube, which then receives data such as your IP address and may set cookies. We use the privacy-enhanced version of the player." },
+        { "title": "Cookies and statistics", "text": "This website sets no cookies of its own and uses no trackers. The hosting provider, Vercel, processes technical data such as your IP address to display and secure the site." },
+        { "title": "Your rights", "text": "You can ask which data we hold about you, and have it corrected or deleted. Send us an email to do so. You can also file a complaint with the Dutch Data Protection Authority." }
+      ]
+    },
+    "notFound": { "metaTitle": "Page not found | MVG Studios", "metaDescription": "This page does not exist.", "title": "This scene isn’t in the film.", "text": "The page does not exist or has moved.", "button": "Go to homepage" },
+    "footer": { "contact": "Contact", "pages": "Pages", "follow": "Follow", "privacy": "Privacy statement" }
   }
 }

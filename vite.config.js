@@ -1,43 +1,33 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
-import fs from 'fs'
-import path from 'path'
+import fs from 'node:fs'
+import { fileURLToPath } from 'node:url'
 
-// Custom Vite Plugin for Local CMS
-function localCmsPlugin() {
-  return {
-    name: 'local-cms',
-    configureServer(server) {
-      server.middlewares.use((req, res, next) => {
-        // Intercept POST requests to /api/save-content
-        if (req.url === '/api/save-content' && req.method === 'POST') {
-          let body = '';
-          req.on('data', chunk => {
-            body += chunk.toString();
-          });
-          req.on('end', () => {
-            try {
-              const contentPath = path.resolve(__dirname, 'src/content.json');
-              // Format the JSON with 2 spaces for readability
-              fs.writeFileSync(contentPath, JSON.stringify(JSON.parse(body), null, 2));
-              
-              res.statusCode = 200;
-              res.setHeader('Content-Type', 'application/json');
-              res.end(JSON.stringify({ success: true, message: 'Content saved successfully!' }));
-            } catch (error) {
-              res.statusCode = 500;
-              res.end(JSON.stringify({ success: false, error: error.message }));
-            }
-          });
-          return;
+const contentPath = fileURLToPath(new URL('./src/content.json', import.meta.url))
+
+// Lets the local editor at /dev write src/content.json. Only exists in `npm run dev`.
+const localEditor = () => ({
+  name: 'local-editor',
+  configureServer(server) {
+    server.middlewares.use('/api/save-content', (req, res, next) => {
+      if (req.method !== 'POST') return next()
+      let body = ''
+      req.on('data', (chunk) => { body += chunk })
+      req.on('end', () => {
+        try {
+          fs.writeFileSync(contentPath, `${JSON.stringify(JSON.parse(body), null, 2)}\n`)
+          res.statusCode = 200
+        } catch {
+          res.statusCode = 500
         }
-        next();
-      });
-    }
-  }
-}
+        res.end()
+      })
+    })
+  },
+})
 
 // https://vite.dev/config/
 export default defineConfig({
-  plugins: [react(), localCmsPlugin()],
+  plugins: [react(), localEditor()],
+  build: { target: 'es2022' },
 })

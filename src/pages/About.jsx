@@ -1,33 +1,29 @@
-import React from 'react';
-import './About.css';
-import contentData from '../content.json';
+import { useSite } from '../hooks';
+import CallToAction from '../components/CallToAction';
+import Still from '../components/Still';
 
-const About = () => {
-  const { about } = contentData;
-
+export default function About() {
+  const { t } = useSite();
+  const { about } = t;
   return (
-    <div className="about-page">
-      <div className="container">
-        <h1 className="massive-title">THE <br/><span className="text-outline">VISION</span></h1>
-        
-        <div className="about-content">
-          <div className="about-text-block">
-            <h2 className="about-subtitle">{about.subtitle}</h2>
-            <p className="about-body">
-              {about.body1}
-            </p>
-            <p className="about-body">
-              {about.body2}
-            </p>
-          </div>
-          
-          <div className="about-image-wrapper">
-             <img src={about.image} alt="Behind the scenes camera" className="editorial-portrait" />
-          </div>
+    <>
+      <div className="page-head">
+        <h1>{about.title}</h1>
+      </div>
+      <div className="about">
+        <figure>
+          <Still name="winnaar" alt={about.imageAlt} eager sizes="(min-width: 900px) 58vw, 100vw" />
+          <figcaption>{about.caption}</figcaption>
+        </figure>
+        <div className="about-text">
+          {about.body.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
         </div>
       </div>
-    </div>
+      <section className="section crew">
+        <h2>{about.crewTitle}</h2>
+        <p>{about.crewText}</p>
+      </section>
+      <CallToAction />
+    </>
   );
-};
-
-export default About;
+}
